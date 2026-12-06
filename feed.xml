@@ -5,8 +5,15 @@
     <link>https://toparz-dev.github.io/IT-news/</link>
     <description>AIを仕事で使う人のための日刊ニュース。話題になった動きを、発表元の資料と報道で確かめて届けます。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://toparz-dev.github.io/IT-news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026年12月6日（日）のIT・AIニュース（2本）</title>
+      <link>https://toparz-dev.github.io/IT-news/articles/2026-12-06.html</link>
+      <guid isPermaLink="true">https://toparz-dev.github.io/IT-news/articles/2026-12-06.html</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
+      <description>&lt;ol&gt;&lt;li&gt;GoogleのChromeが一部サイトで警告へ　運営者は2027年3月15日より前に対応&lt;/li&gt;&lt;li&gt;OpenAIとAnthropicが暗号の弱点発見を公表　自社の移行を2027年前半へ&lt;/li&gt;&lt;/ol&gt;</description>
+    </item>
     <item>
       <title>2026年12月5日（土）のIT・AIニュース（2本）</title>
       <link>https://toparz-dev.github.io/IT-news/articles/2026-12-05.html</link>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026年12月6日（日）のIT・AIニュース｜ToPARZ IT News</title>
+<meta name="description" content="今日の2本：GoogleのChromeが一部サイトで警告へ　運営者は2027年3月15日より前に対応／OpenAIとAnthropicが暗号の弱点発見を公表　自社の移行を2027年前半へ">
+<link rel="canonical" href="https://toparz-dev.github.io/IT-news/articles/2026-12-06.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ToPARZ IT News">
+<meta property="og:title" content="2026年12月6日（日）のIT・AIニュース｜ToPARZ IT News">
+<meta property="og:description" content="今日の2本：GoogleのChromeが一部サイトで警告へ　運営者は2027年3月15日より前に対応／OpenAIとAnthropicが暗号の弱点発見を公表　自社の移行を2027年前半へ">
+<meta property="og:url" content="https://toparz-dev.github.io/IT-news/articles/2026-12-06.html">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-12-06">
+<meta name="build-id" content="23d23dd66439d3a4">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="ToPARZ IT News" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=3cab6eb8">
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="../">ToPARZ IT News</a>
+    <p class="masthead-tagline">AIを仕事で使う人のための日刊ニュース。話題になった動きを、発表元の資料と報道で確かめて届けます。</p>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <header class="issue-head">
+    <p class="kicker">Daily IT News ・ No.61</p>
+    <h1 class="issue-title">2026年12月6日（日）</h1>
+    <p class="issue-meta"><span>2本</span><span>読了 約5分</span></p>
+    
+  </header>
+
+  
+
+  <article class="story" id="story-1">
+<p class="story-num">01</p>
+<h2 class="story-title"><span class="title-part">GoogleのChromeが一部サイトで警告へ</span><span class="title-gap"> </span><span class="title-part">運営者は2027年3月15日より前に対応</span></h2>
+<section class="part part-summary">
+<h3 class="part-title">3行で言うと</h3>
+<ul class="story-list"><li>サイトの証明書（接続先が本物かを確かめるもの）は、有効期限内でも対象なら警告が出る。Chrome標準の信頼リストにつながる証明書に適用する変更だ</li><li>証明書の発行を担う認証局（CA）をたどり、いずれかの鍵の方式が<span class="nobr">「ECDSA P-256」</span>なら対象だ。サイト自身の鍵だけがこの方式なら対象外になる</li><li>顧客のサイトを保守する会社は、対象サイトと証明書の交換担当を今週確認したい。サーバー事業者が管理する場合も、切り替わる時期を尋ねる</li></ul>
+</section>
+<p class="story-lead">Googleは12月3日（米国時間）、ブラウザのChromeで、サイトの証明書を信頼する条件を変更すると発表しました。対象の認証局にはすでに連絡済みとしています。サイトが今は問題なく開けても、今回決まった期限に対応できるとは限りません。</p>
+<section class="part part-plain">
+<h3 class="part-title">サイト自身の証明書から、発行元をたどって調べる</h3>
+<p>対象は、Chrome Root Store（Chromeが標準で信頼する認証局の一覧）に載るルートCAへ至る証明書チェーンです。チェーンは、サイトの証明書から発行元をたどるつながりです。途中の中間CAや、別の認証局から署名されたCAも含めて、鍵の方式を調べます。</p>
+<p>Googleの詳細通知によると、サイト自身の鍵だけが<span class="nobr">P-256</span>なら、今回の制限の対象にはなりません。反対に、サイト自身の鍵を別の方式へ変えても、認証局側に<span class="nobr">P-256</span>が残っていれば対応は終わりません。</p>
+<p>発行日や有効期限による猶予もありません。期限より前に発行された証明書でも、対象の認証局につながったままなら、予定日から証明書エラーになります。必要なのは、チェーン内に<span class="nobr">P-256</span>の認証局の鍵を含まない証明書への交換です。</p>
+</section>
+<section class="part part-plain">
+<h3 class="part-title">自動更新で移れるかは、発行元の切り替え次第</h3>
+<p>Googleは認証局に、新しく発行する証明書の経路を切り替え、自動更新でも対応済みのチェーンを標準で使うよう求めています。その準備ができれば、サイト運営者が個別に操作せず、通常の更新で移れる場合があります。</p>
+<p>期限を過ぎても有効な証明書については、認証局に利用者への通知と再発行の支援を求めています。多くのサイトをまとめて管理するサービスを優先する方針も示しました。</p>
+<p>自動更新の設定があるだけでは、対応済みとは判断できません。更新後の証明書が、どの認証局を経由するかまで確かめる必要があります。Googleは、新しい情報次第で期限を早めたり、別の鍵の方式にも制限を広げたりする場合があるとも明記しています。</p>
+</section>
+<section class="part part-plain">
+<h3 class="part-title">今回の交換で、暗号の移行がすべて終わるわけではない</h3>
+<p>Googleが代わりの鍵として勧める<span class="nobr">P-384</span>や大きなRSA鍵も、量子コンピューターによる攻撃への対策にはなりません。今回の変更は、より強い従来方式へ移す暫定措置です。量子コンピューターによる攻撃に備える耐量子暗号への移行には、別の対応が残ります。</p>
+<p>Googleの告知には、AIの試験中に見つかった暗号の弱点への言及がありません。Android Authorityは12月4日付の記事で、米政府の12月2日の暗号に関する発表とChromeの変更が関係するのかをGoogleに尋ねたとしています。同記事には回答が掲載されていません。交換期限が決まったことから、特定の暗号が実際に破られたとまでは判断できません。</p>
+</section>
+<section class="part part-insight">
+<h3 class="part-title">どう見るか</h3>
+<p>今回の対応は、顧客サイトの証明書更新として保守予定に入れます。経営・事務の担当者は「自社と顧客の対象サイトはどれか。証明書を誰が管理し、いつ交換<span class="nobr">できるか」を</span>開発担当者に確認します。</p>
+<p>開発担当者は発行元かサーバー事業者に「このサイトの証明書チェーンに、ECDSA <span class="nobr">P-256</span>の認証局の鍵があるか。対象ならいつ交換<span class="nobr">できるか」と</span>確認します。自動更新で切り替わる場合も、更新後のチェーンを確認してから対応を完了とします。</p>
+</section>
+<section class="part part-spec">
+<h3 class="part-title">メモ：対象と期限の条件</h3>
+<ul class="story-list"><li><strong>開始時刻</strong>：2027年3月15日午前0時UTC、日本時間は同日午前9時。Chrome 164以降での適用を予定</li><li><strong>認証局の代替鍵</strong>：Googleの推奨は<span class="nobr">P-384</span>、または3,072ビット以上のRSA。今回、ほかの鍵の種類や大きさは制限対象に加えていない</li><li><strong>次の段階</strong>：Googleは耐量子認証のためのMerkle Tree Certificatesを準備中。試験用の証明書は、通常のChromeで信頼される本番用証明書にはならない</li></ul>
+</section>
+<footer class="story-source"><span class="label">出典</span><span class="source-item"><a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/" target="_blank" rel="noopener">Googleの発表</a><span class="domain">blog.google</span></span><span class="source-item"><a href="https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o/m/F3coxh88BgAJ" target="_blank" rel="noopener">Chrome Root Programの対象範囲・自動更新・開始時刻の詳細</a><span class="domain">groups.google.com</span></span><span class="source-item"><a href="https://www.androidauthority.com/google-chrome-block-websites-warning-march-2027-3742972/" target="_blank" rel="noopener">Android Authorityの報道</a><span class="domain">androidauthority.com</span></span><span class="source-item"><a href="https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf" target="_blank" rel="noopener">米政府の12月2日付声明</a><span class="domain">whitehouse.gov</span></span></footer>
+</article>
+
+<article class="story" id="story-2">
+<p class="story-num">02</p>
+<h2 class="story-title"><span class="title-part">OpenAIとAnthropicが暗号の弱点発見を公表</span><span class="title-gap"> </span><span class="title-part">自社の移行を2027年前半へ</span></h2>
+<section class="part part-summary">
+<h3 class="part-title">3行で言うと</h3>
+<ul class="story-list"><li>両社は、未公開AIの試験中に各社の研究者がインターネットを守る暗号の一部に弱点を別々に発見したと公表。手法と正確な発見時期は明かしていない</li><li>両社は、米国NISTの耐量子暗号（量子コンピューターによる攻撃に備える暗号方式）の標準には影響せず、一般の人々への差し迫った脅威ではないと説明する</li><li>普段のチャットで使える機能の追加ではない。この声明に利用者の設定変更は案内されておらず、各サービスの正式な移行案内を待つ段階だ</li></ul>
+</section>
+<p class="story-lead">OpenAIとAnthropicは12月5日（米国時間）、暗号技術に関する共同声明を公開しました。発見は米政府へ報告済みで、政府の12月2日の発表が指していたものだと説明しています。両社は数年先だった自社システムの耐量子暗号への移行を2027年前半へ前倒しし、重要なシステムはさらに早く終える方針です。声明は、先にAnthropicが公表した格子暗号の研究とは別の発見だと明記しています。</p>
+<section class="part part-spec">
+<h3 class="part-title">メモ：公表された範囲</h3>
+<ul class="story-list"><li><strong>分からない点</strong>：声明には、影響する暗号方式の名前や、攻撃に必要な費用は示されていない</li><li><strong>AI側の対策</strong>：両社は、広く使われる暗号への新たな攻撃をAIが手助けしないよう、商用・社内用のAIの保護措置も強めると説明</li></ul>
+</section>
+<footer class="story-source"><span class="label">出典</span><span class="source-item"><a href="https://openai.com/index/joint-statement-recent-advances-cryptography/" target="_blank" rel="noopener">OpenAIの共同声明</a><span class="domain">openai.com</span></span><span class="source-item"><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Anthropicの共同声明</a><span class="domain">anthropic.com</span></span><span class="source-item"><a href="https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html?version=meter+at+null?utm_source%3Dsidebar" target="_blank" rel="noopener">The Hacker Newsの報道</a><span class="domain">thehackernews.com</span></span></footer>
+</article>
+
+  <p class="issue-scope">この号について：12月6日朝（日本時間）に専用のX収集リスト・ホーム・検索で話題を確認し、Googleの告知と詳細通知、AI各社の共同声明、報道の本文を照合しました</p>
+
+  <nav class="issue-nav" aria-label="前後の号"><a class="prev" href="2026-12-05.html"><small>前の号</small>← 2026年12月5日（土）</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="policy">編集方針：Xで話題になった動きから、仕事への影響が大きいものを選びます。内容と数値は、発表元の資料、第三者の計測、報道で確かめます。発表元の主張と確かめた事実を書き分け、編集部の見方は「どう見るか」の欄に分けて書きます。誤りは、訂正の注記を付けて直します。</p>
+    <p class="colophon">© 2026 合同会社ToPARZ ・ <a href="../">バックナンバー</a> ・ <a href="../feed.xml">RSS</a></p>
+  </div>
+</footer>
+</body>
+</html>
