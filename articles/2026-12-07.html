@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026年12月7日（月）のIT・AIニュース｜ToPARZ IT News</title>
+<meta name="description" content="今日の1本：GoogleのGemini 4、アプリ開発用サービスで処理済み入力をディスクにも保存">
+<link rel="canonical" href="https://toparz-dev.github.io/IT-news/articles/2026-12-07.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ToPARZ IT News">
+<meta property="og:title" content="2026年12月7日（月）のIT・AIニュース｜ToPARZ IT News">
+<meta property="og:description" content="今日の1本：GoogleのGemini 4、アプリ開発用サービスで処理済み入力をディスクにも保存">
+<meta property="og:url" content="https://toparz-dev.github.io/IT-news/articles/2026-12-07.html">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-12-07">
+<meta name="build-id" content="37f3e2d2d82c674c">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="ToPARZ IT News" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=3cab6eb8">
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="../">ToPARZ IT News</a>
+    <p class="masthead-tagline">AIを仕事で使う人のための日刊ニュース。話題になった動きを、発表元の資料と報道で確かめて届けます。</p>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <header class="issue-head">
+    <p class="kicker">Daily IT News ・ No.62</p>
+    <h1 class="issue-title">2026年12月7日（月）</h1>
+    <p class="issue-meta"><span>1本</span><span>読了 約4分</span></p>
+    
+  </header>
+
+  
+
+  <article class="story" id="story-1">
+<p class="story-num">01</p>
+<h2 class="story-title">GoogleのGemini 4、アプリ開発用サービスで処理済み入力をディスクにも保存</h2>
+<section class="part part-summary">
+<h3 class="part-title">3行で言うと</h3>
+<ul class="story-list"><li>追加保存料なしで、メモリから外れた入力の計算結果をディスクにも保存できる。期限はデータ作成から最長12時間。再利用分の入力料金は従来と同じ95%引きで、処理全体の割引ではない</li><li>会話の保存をオフにしても、一時保存は続く。ディスク保存の除外が承認されたプロジェクトでも、従来のメモリ内保存は残る</li><li>対象はソフトからAIを呼ぶAPI。Geminiを業務アプリに組み込む会社は、顧客と約束した保存条件と実際の再利用量を開発担当者に確認したい</li></ul>
+</section>
+<p class="story-lead">11月19日号では、Gemini 4 Neonの性能と料金を伝えました。今回は、入力を再利用する際の保存方法の変更です。Googleは12月4日付のAPI更新履歴で、Gemini 4の暗黙キャッシュを拡張したと案内しました。キャッシュは、処理済みの入力を保存し、同じ入力の計算をやり直さずに使う仕組みです。</p>
+<section class="part part-plain">
+<h3 class="part-title">12時間の再利用が保証されるわけではない</h3>
+<p>これまでのメモリ内の保存に加え、そこから外れたデータを暗号化し、SSDという記憶装置にも保存できるようになりました。Googleは、この保存先を加えてキャッシュが使える機会を増やすと説明しています。利用者が有効にする追加の操作はありません。</p>
+<p>SSDでの保存上限は、キャッシュを作ってから12時間です。それより前に消えることもあります。メモリ側の上限は別に最大24時間で、こちらも保持を保証していません。定期的に同じ依頼を送っても、保存を延長できるとは限りません。</p>
+<p>ByteForwardの報道も、値下げや一定時間の保持を保証する変更ではない点を指摘しています。SSD追加による費用削減を測った第三者の結果は、確認した範囲では公表されていません。</p>
+</section>
+<section class="part part-plain">
+<h3 class="part-title">会話を保存しない設定だけでは止められない</h3>
+<p>会話を扱うInteractions APIには、サーバー側に会話を残さない<code>store=false</code>という指定があります。この指定でも、Gemini 4の暗黙キャッシュはSSD保存を含めて使われます。会話履歴と、計算結果の一時保存を別々に扱うためです。</p>
+<p>Googleの文書によると、保存データは暗号化され、プロジェクトごとに分離されます。別のプロジェクトへ提供されることはなく、有料サービスではAIの学習にも使われません。一方、学習に使わないことと、ディスクへ書き込まないことは同じ条件ではありません。</p>
+<p>SSD保存から除外されるのは、ゼロデータ保持（ZDR）の例外が承認されたプロジェクトです。通常の有料契約だけで、この例外が適用されるわけではありません。顧客に「入力は保<span class="nobr">存しない」と</span>説明している場合は、その約束にキャッシュも含まれるか、利用するプロジェクトが例外の対象かを確かめる必要があります。</p>
+</section>
+<section class="part part-plain">
+<h3 class="part-title">減る費用は、実際に再利用できた入力で決まる</h3>
+<p>たとえばGemini 4 NeonのStandard料金では、入力100万トークンあたり通常<span class="nobr">3ドル</span>に対し、再利用された分は<span class="nobr">0.15ドル</span>です。トークンはAIが扱う情報量の単位です。出力や、再利用できない入力まで割引になる仕組みではありません。</p>
+<p>暗黙キャッシュを使うには、入力が最低4,096トークン必要です。同じ内容でも、先頭付近に毎回違う時刻や識別番号を入れると、その位置から後ろは一致しなくなります。共通の指示や資料を先に置き、変わる質問や時刻を最後に置く構成が、公式ガイドで勧められています。</p>
+<p>実際の効果は、Interactions APIの応答にある<code>usage.total_cached_tokens</code>を<code>usage.total_input_tokens</code>で割って確かめます。入力のうち再利用された割合であり、処理全体の費用削減率ではありません。休止後に作業を再開したときも記録し、毎回同じ割引を受けられる前提で見積もらないようにします。</p>
+</section>
+<section class="part part-insight">
+<h3 class="part-title">どう見るか</h3>
+<p>Gemini APIを使う業務アプリの担当者は、保存条件を確認してから、費用を見直します。経営・事務の担当者は「顧客に説明したデータの保存条件を満たしているか。入力と出力を合わせた費用は、実績でどれだけ変<span class="nobr">わったか」を</span>開発担当者に尋ねます。</p>
+<p>開発担当者は、共通資料を使う処理で入力の配置を点検し、変更前後の再利用量と総費用を比べます。割引を受けられない回も含めて見積もれば、無料の保存機能を保証された値下げと取り違えずに使えます。</p>
+</section>
+<section class="part part-spec">
+<h3 class="part-title">メモ：APIで確かめる条件</h3>
+<ul class="story-list"><li><strong>今回の対象</strong>：Gemini Developer APIのGemini 4。ふだんのGeminiアプリの設定変更を案内する告知ではない</li><li><strong>保存の料金</strong>：暗黙キャッシュの保存料・書き込み加算はなし。Gemini 4は保持時間を自分で決める明示的キャッシュには非対応</li><li><strong>出力の料金</strong>：NeonのStandardは100万トークンあたり<span class="nobr">15ドル</span>。AIが考える分も含む</li><li><strong>再利用の限界</strong>：Gemini 4は末尾の少なくとも2,050トークンを通常の入力料金で再計算する。入力全量の割引を前提にしない</li></ul>
+</section>
+<footer class="story-source"><span class="label">出典</span><span class="source-item"><a href="https://aistudio.google.com/docs/changelog#12-04-2026" target="_blank" rel="noopener">Googleの12月4日付更新履歴</a><span class="domain">aistudio.google.com</span></span><span class="source-item"><a href="https://aistudio.google.com/docs/caching" target="_blank" rel="noopener">保存方式・条件・利用量の確認方法</a><span class="domain">aistudio.google.com</span></span><span class="source-item"><a href="https://aistudio.google.com/docs/zdr" target="_blank" rel="noopener">Googleのデータ保持とZDR例外の説明</a><span class="domain">aistudio.google.com</span></span><span class="source-item"><a href="https://aistudio.google.com/docs/pricing#gemini-4-neon" target="_blank" rel="noopener">Neonの公式API料金表</a><span class="domain">aistudio.google.com</span></span><span class="source-item"><a href="https://bytefwd.com/gemini-4-api-ssd-prompt-caching/" target="_blank" rel="noopener">ByteForwardの報道</a><span class="domain">bytefwd.com</span></span></footer>
+</article>
+
+  <p class="issue-scope">この号について：12月7日朝（日本時間）に専用のX収集リスト・ホーム・検索で話題を確認し、Googleの更新履歴・公式文書・料金表と報道を照合しました</p>
+
+  <nav class="issue-nav" aria-label="前後の号"><a class="prev" href="2026-12-06.html"><small>前の号</small>← 2026年12月6日（日）</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="policy">編集方針：Xで話題になった動きから、仕事への影響が大きいものを選びます。内容と数値は、発表元の資料、第三者の計測、報道で確かめます。発表元の主張と確かめた事実を書き分け、編集部の見方は「どう見るか」の欄に分けて書きます。誤りは、訂正の注記を付けて直します。</p>
+    <p class="colophon">© 2026 合同会社ToPARZ ・ <a href="../">バックナンバー</a> ・ <a href="../feed.xml">RSS</a></p>
+  </div>
+</footer>
+</body>
+</html>
