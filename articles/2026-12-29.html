@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026年12月29日（火）のIT・AIニュース｜ToPARZ IT News</title>
+<meta name="description" content="今日の2本：PCアプリ「Claude Desktop」の端末検査をAnthropicが削除　旧版は更新を確認／OpenAI「Codex Cloud」がiPhoneアプリをブラウザで試作可能に　実機導入にはMacが必要">
+<link rel="canonical" href="https://toparz-dev.github.io/IT-news/articles/2026-12-29.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ToPARZ IT News">
+<meta property="og:title" content="2026年12月29日（火）のIT・AIニュース｜ToPARZ IT News">
+<meta property="og:description" content="今日の2本：PCアプリ「Claude Desktop」の端末検査をAnthropicが削除　旧版は更新を確認／OpenAI「Codex Cloud」がiPhoneアプリをブラウザで試作可能に　実機導入にはMacが必要">
+<meta property="og:url" content="https://toparz-dev.github.io/IT-news/articles/2026-12-29.html">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-12-29">
+<meta name="build-id" content="cb8ac3664790ca99">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="ToPARZ IT News" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=3cab6eb8">
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="../">ToPARZ IT News</a>
+    <p class="masthead-tagline">AIを仕事で使う人のための日刊ニュース。話題になった動きを、発表元の資料と報道で確かめて届けます。</p>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <header class="issue-head">
+    <p class="kicker">Daily IT News ・ No.63</p>
+    <h1 class="issue-title">2026年12月29日（火）</h1>
+    <p class="issue-meta"><span>2本</span><span>読了 約5分</span></p>
+    
+  </header>
+
+  
+
+  <article class="story" id="story-1">
+<p class="story-num">01</p>
+<h2 class="story-title"><span class="title-part">PCアプリ<span class="nobr">「Claude Desktop」の</span>端末検査をAnthropicが削除</span><span class="title-gap"> </span><span class="title-part">旧版は更新を確認</span></h2>
+<section class="part part-summary">
+<h3 class="part-title">3行で言うと</h3>
+<ul class="story-list"><li>端末識別子やウイルス対策ソフトの状態、通信ポートなど136項目を集められる暗号化ファイル（Windows版のオフライン検証）が、12月28日公開の版から削除された。24日公開の旧版には残る</li><li>記録された1回の実通信でサーバーが求めたのは26項目で、チャット本文は読まないとしている。個人設定では止められなかった</li><li>Claude Desktopを業務PCで使う会社は、削除済みの版へ更新されているかを今週確認したい</li></ul>
+</section>
+<p class="story-lead">Anthropicは12月28日（米国時間）、PCアプリ<span class="nobr">「Claude Desktop」</span>から端末情報を調べる暗号化ファイル<span class="nobr">「Umber Finch」を</span>削除しました。外部の開発者が解析結果を公表した後、担当者が試験の停止を説明し、同社は更新版で取り除きました。</p>
+<section class="part part-plain">
+<h3 class="part-title">サーバーの鍵で動き、個人設定では止められなかった</h3>
+<p>このファイル（<code>umber-finch.bin</code>）は、技術メディアSulatの公式インストーラー調査で12月15日のLinux版から確認され、12月24日公開の20.3155.1ではMac・Windows・Linuxのすべてに含まれていました。</p>
+<p>非公式プラグイン開発元LiteLoaderCCの検証報告によると、ファイルはアプリ内に暗号化して置かれ、サーバーから復号鍵と検査項目の一覧を受け取って動きます。Sulatは独立監査の結果として、起動約30秒後かログイン時に1アカウント1日最大1回問い合わせる仕組みだったと伝えています。</p>
+<p>LiteLoaderCCがWindows版の20.3155.1をオフラインの試験環境で動かすと、ファイルは153回のシステム照会を行い、136項目のレポートを作りました。端末の識別子、ウイルス対策ソフトやディスク暗号化の状態、開いている通信ポート、仮想マシンの兆候、ユーザー名などが含まれます。外側の処理ではアプリの画面内での5秒間のキー入力とマウス操作の回数も数えますが、押したキーの中身やチャット本文は記録しません。</p>
+<p>一方、136項目はコードが照会できる範囲です。LiteLoaderCCが12月25日に記録した1回の実通信で、サーバーが求めたのは26項目でした。この検査を止める個人設定はなく、分析設定をオフにしても止まらなかったとLiteLoaderCCやSulatが伝えています。</p>
+</section>
+<section class="part part-plain">
+<h3 class="part-title">担当者は不正対策の試験と説明。対象数と保存期間は未公表</h3>
+<p>AnthropicでClaude Codeに関わるAddy Osmani氏は12月27日（米国時間）にXで、規約違反のアカウント大量作成や転売を検知するため一部アカウントで行った試験だと説明し、チャットは読まず試験は無効にしたと述べました。翌28日には、自身は変更に関与しておらず、知ってすぐ無効化を要請し、今後はより高い基準を求めるよう伝えたとXに投稿しました。</p>
+<p>12月28日公開の20.3155.2と19.39161.8（Mac・Windows・Linux）からファイルが消えたことをSulatが確認しました。LiteLoaderCCもMacとWindowsの20.3155.2で関連ファイルと文字列が0件だと報告しています。</p>
+<p>ただ、試験の対象アカウント数、実際の収集項目、データの保存期間、この検査によるアカウント停止の有無は未公表です。別の検査手段への置き換えの有無も外部からは確認できていません。Anthropicのプライバシーポリシーは不正防止に端末の種類やOS、識別子を集めると記しますが、ウイルス対策ソフトやキーボード、マウスへの言及はありません。</p>
+</section>
+<section class="part part-insight">
+<h3 class="part-title">どう見るか</h3>
+<p>不正転売を防ぐ事情はあっても、事前告知のない暗号化ファイルの同梱は業務PCで使う会社の信頼を損ねました。Anthropicが公式文書で検査の範囲と保存期間を明記すれば、企業は導入可否を判断しやすくなります。</p>
+<p>経営・事務の担当者は「社内のClaude Desktopが20.3155.2か19.39161.8以降へ更<span class="nobr">新済みか」を</span>開発担当者に確認します。開発担当者はClaude Desktopの版を確かめ、20.3155.1など旧版ならアプリの更新機能や公式サイトの最新版インストーラーで更新します。回避用の非公式プラグインは規約違反の恐れがあるため使わず、導入を控える場合はブラウザ版に切り替えます。</p>
+</section>
+<section class="part part-spec">
+<h3 class="part-title">メモ：確認と対象外の条件</h3>
+<ul class="story-list"><li><strong>Macでの確認</strong>：Node.jsがあれば <code>npx @electron/asar list &quot;/Applications/Claude.app/Contents/Resources/app.asar&quot; | grep umber</code> を実行し、何も出なければファイルはない</li><li><strong>動作しなかった条件</strong>：未ログイン時、他社クラウド経由でClaudeを使う企業、米国の医療プライバシー規制対象の組織（Sulatの報告）</li><li><strong>ブラウザ版の違い</strong>：ブラウザ版ClaudeはPCのマシンIDやセキュリティチップを読み取れない</li></ul>
+</section>
+<footer class="story-source"><span class="label">出典</span><span class="source-item"><a href="https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md" target="_blank" rel="noopener">LiteLoaderCCの検証報告（GitHub）</a><span class="domain">github.com</span></span><span class="source-item"><a href="https://news.sulat.com/2026/12/28/claude-desktop-device-check/" target="_blank" rel="noopener">Sulatの公式インストーラー検証</a><span class="domain">news.sulat.com</span></span><span class="source-item"><a href="https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic" target="_blank" rel="noopener">The Next Webの報道</a><span class="domain">thenextweb.com</span></span><span class="source-item"><a href="https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html" target="_blank" rel="noopener">Security Affairsの報道</a><span class="domain">securityaffairs.com</span></span><span class="source-item"><a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropicのプライバシーポリシー</a><span class="domain">anthropic.com</span></span></footer>
+</article>
+
+<article class="story" id="story-2">
+<p class="story-num">02</p>
+<h2 class="story-title"><span class="title-part">OpenAI<span class="nobr">「Codex Cloud」が</span>iPhoneアプリをブラウザで試作可能に</span><span class="title-gap"> </span><span class="title-part">実機導入にはMacが必要</span></h2>
+<section class="part part-summary">
+<h3 class="part-title">3行で言うと</h3>
+<ul class="story-list"><li>PCやスマホから作りたいiPhone・iPadアプリを言葉で指示すると、ブラウザで動く試作品をチャット横で操作しながら改良できる。Xcode（Appleの開発ソフト）の準備は不要だ</li><li>対象はChatGPTのPlus・Pro・BusinessでCodex Cloudを使える利用者。AndroidとApple Watchには対応しない</li><li>Codexを使う会社には画面の試作を早める機能だが、今日すぐ設定を変える必要はない</li></ul>
+</section>
+<p class="story-lead">OpenAIは12月28日（米国時間）、クラウド上で開発する<span class="nobr">「Codex Cloud」に</span>、iPhone・iPadアプリ向けのライブプレビュー機能を追加しました。クラウド環境の作成と公開はPCまたはウェブで行い、公開済みの環境をスマホのタスクでも選べます。チャット内の限定リンクを開いてもiPhoneにはインストールされず、公式ヘルプによると、実際のアプリとしてビルド・署名・インストールするにはXcodeを入れたMacが引き続き必要です。</p>
+<section class="part part-spec">
+<h3 class="part-title">メモ：試すときの条件</h3>
+<ul class="story-list"><li><strong>管理環境での利用</strong>：管理されたワークスペースでは管理者がCodex Cloudの利用可否を制御する</li><li><strong>スマホでの確認</strong>：クラウド環境を持つアカウントでサインインし、チャット内の限定リンクを開く</li><li><strong>対応範囲と検証状況</strong>：米メディア9to5Macは、プレビューが対応するのはAppleのUI技術SwiftUIの一部だと伝えている。開発時間の短縮について、確認した範囲では第三者の計測は公表されていない</li><li><strong>仮想マシンの復元期限</strong>：既定では最後の作業開始か再開から最大7日間復元できる。必要なコードはGitなどへ保存する</li></ul>
+</section>
+<footer class="story-source"><span class="label">出典</span><span class="source-item"><a href="https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446" target="_blank" rel="noopener">OpenAI公式コミュニティの発表</a><span class="domain">community.openai.com</span></span><span class="source-item"><a href="https://help.openai.com/en/articles/20001545-using-codex-cloud" target="_blank" rel="noopener">OpenAI公式ヘルプ（Using Codex Cloud）</a><span class="domain">help.openai.com</span></span><span class="source-item"><a href="https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/" target="_blank" rel="noopener">9to5Macの報道</a><span class="domain">9to5mac.com</span></span></footer>
+</article>
+
+  <p class="issue-scope">この号について：12月29日朝（日本時間）に専用のX収集リスト・ホーム・検索で話題を確認し、発表元の文書・プライバシーポリシー、第三者の検証報告と報道を照合しました</p>
+
+  <nav class="issue-nav" aria-label="前後の号"><a class="prev" href="2026-12-07.html"><small>前の号</small>← 2026年12月7日（月）</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="policy">編集方針：Xで話題になった動きから、仕事への影響が大きいものを選びます。内容と数値は、発表元の資料、第三者の計測、報道で確かめます。発表元の主張と確かめた事実を書き分け、編集部の見方は「どう見るか」の欄に分けて書きます。誤りは、訂正の注記を付けて直します。</p>
+    <p class="colophon">© 2026 合同会社ToPARZ ・ <a href="../">バックナンバー</a> ・ <a href="../feed.xml">RSS</a></p>
+  </div>
+</footer>
+</body>
+</html>
