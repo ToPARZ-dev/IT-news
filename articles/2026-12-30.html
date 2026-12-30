@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026年12月30日（水）のIT・AIニュース｜ToPARZ IT News</title>
+<meta name="description" content="今日の2本：更新しても直らないPC操作AIの脆弱性が実攻撃で悪用　ByteDance「UI-TARS」／Google「Gemini 4」2モデルのコードがテスト環境から流出　顧客データへの不正アクセスの兆候なし">
+<link rel="canonical" href="https://toparz-dev.github.io/IT-news/articles/2026-12-30.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ToPARZ IT News">
+<meta property="og:title" content="2026年12月30日（水）のIT・AIニュース｜ToPARZ IT News">
+<meta property="og:description" content="今日の2本：更新しても直らないPC操作AIの脆弱性が実攻撃で悪用　ByteDance「UI-TARS」／Google「Gemini 4」2モデルのコードがテスト環境から流出　顧客データへの不正アクセスの兆候なし">
+<meta property="og:url" content="https://toparz-dev.github.io/IT-news/articles/2026-12-30.html">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-12-30">
+<meta name="build-id" content="7a6e591bae2f34cf">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="ToPARZ IT News" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=3cab6eb8">
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="../">ToPARZ IT News</a>
+    <p class="masthead-tagline">AIを仕事で使う人のための日刊ニュース。話題になった動きを、発表元の資料と報道で確かめて届けます。</p>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <header class="issue-head">
+    <p class="kicker">Daily IT News ・ No.64</p>
+    <h1 class="issue-title">2026年12月30日（水）</h1>
+    <p class="issue-meta"><span>2本</span><span>読了 約5分</span></p>
+    <p class="issue-intro">開発者のPCで動くAIエージェントと、AI開発元のテスト環境の両面で、セキュリティ事案が公表されました。</p>
+  </header>
+
+  
+
+  <article class="story" id="story-1">
+<p class="story-num">01</p>
+<h2 class="story-title"><span class="title-part">更新しても直らないPC操作AIの脆弱性が実攻撃で悪用</span><span class="title-gap"> </span><span class="title-part">ByteDance<span class="nobr">「UI-TARS」</span></span></h2>
+<section class="part part-summary">
+<h3 class="part-title">3行で言うと</h3>
+<ul class="story-list"><li>無料AIエージェント<span class="nobr">「UI-TARS」</span>付属のMCPサーバー（AIと外部ツールをつなぐ仲介ソフト）を外部通信モードで動かすと、認証なしでコマンドを実行される深刻度最大の脆弱性が悪用されている</li><li>GitHubでは7月に修正されたがnpmに未反映のまま11月にリポジトリが凍結され、最新版を入れても脆弱な版が入る。手元限定で動かしても別の脆弱性が残る</li><li>開発会社は、社員が<span class="nobr">UI-TARS</span>を試用して外部通信を開いたまま残していないかを今週確認し、不要なら削除するか手元完結の方式へ切り替えたい</li></ul>
+</section>
+<p class="story-lead">TikTokの親会社ByteDanceが公開したオープンソースのAIエージェント<span class="nobr">「UI-TARS」で</span>、深刻度が10点満点で最大の脆弱性（<span class="nobr">CVE-2026-81735</span>、CVSS 3.1で10.0）が実攻撃に悪用されています。セキュリティ企業のPluto Securityが12月28日（現地時間）に報告を公開しました。脆弱性情報を扱うVulnCheckは12月26日、攻撃を検知するおとり環境での観測をもとに、この脆弱性を既知の悪用一覧（KEV）へ追加しています。実攻撃の具体的な手口は公表されていません。</p>
+<section class="part part-plain">
+<h3 class="part-title">説明書は手元限定なのに、実際は全ネットワークへ開放</h3>
+<p><span class="nobr">UI-TARS</span>は画面を見てPCを操作するAIエージェントで、コマンド実行・ファイル操作・ブラウザ操作のMCPサーバーを同梱します。Pluto Securityによると、READMEの手順どおりにHTTPモードで起動すると、ヘルプには手元のPC内が既定と出るのに、実コードは全ネットワーク（<code>::</code>）で待ち受けます。認証もなく、社内LANや公衆<span class="nobr">Wi-Fi</span>から到達できれば、コマンド用では起動者の権限で任意のコマンドを実行され、ファイル用でも許可フォルダ内を読み書きされます。</p>
+<p>初版の2025年5月は手元限定でしたが、6月24日の別件修正で既定値が全ネットワークへ変わり、1年以上放置されました。</p>
+</section>
+<section class="part part-plain">
+<h3 class="part-title">GitHubは修正済みでもnpmは未修正、版番号でも見分けられない</h3>
+<p>Pluto Securityが2026年6月8日に非公開で報告すると、ByteDanceは7月1日にGitHub上で既定値を手元限定へ戻しました。しかし報告へ返信もせず勧告も出さず、npmへ未公開のまま11月9日にリポジトリをアーカイブ（読み取り専用）にしました。</p>
+<div class="table-wrap"><table class="story-table"><thead><tr><th class="left" scope="col">パッケージ名</th><th class="left" scope="col">npmの最新版</th><th class="left" scope="col">公開日</th></tr></thead><tbody><tr><td class="left"><code>mcp-http-server</code></td><td class="left num">1.2.4</td><td class="left num">2025年7月21日</td></tr><tr><td class="left"><code>@agent-infra/mcp-server-commands</code></td><td class="left num">1.2.29</td><td class="left num">2025年12月15日</td></tr><tr><td class="left"><code>@agent-infra/mcp-server-filesystem</code></td><td class="left num">1.2.29</td><td class="left num">2025年12月15日</td></tr></tbody></table></div>
+<p class="note">※12月30日時点でnpmレジストリから確認した最新版です。3つとも脆弱なままで、既定で全ネットワークを待ち受けます。ブラウザ用サーバーも同じ<code>mcp-http-server</code>を使います。</p>
+<p>修正後のGitHub上のコードも版番号が1.2.4のままで、番号の比較だけでは判別できません。Pluto Securityによると、8月27日のCVE公表から12月26日までに、<code>mcp-http-server</code>はnpmで86,603回ダウンロードされています。</p>
+<p>手元限定（<code>127.0.0.1</code>）へ直した版でも、接続元の検査がないため別の脆弱性が未修正です。ブラウザ経由で手元のサーバーへ不正に指示を送るDNSリバインディングが成立する問題で、識別番号は<span class="nobr">GHSA-h392-jwjc-v348</span>（CVSS 3.1で9.6）です。最新のChromeやFirefoxは外部サイトからの攻撃を防ぎますが、Pluto Securityの検証では、同じ社内ネットワーク上のページや悪質なブラウザ拡張機能からは実行できました。</p>
+</section>
+<section class="part part-insight">
+<h3 class="part-title">どう見るか</h3>
+<p>使っているなら更新を待たずすぐ手を打ちます。Pluto SecurityはAIエージェント可視化製品を売る立場ですが、配布元の未更新と開発終了は一次情報で確かめられます。ByteDanceがリポジトリを再開してnpmへ修正版を出すまでは安全な更新経路がありません。</p>
+<p>経営・事務の担当者は「<span class="nobr">UI-TARS</span>や関連のMCPサーバーを業務PCやサーバーに入れていないか、外部通信モード（HTTP）で動かして<span class="nobr">いないか」を</span>開発担当者に確認します。開発担当者は<code>--port</code>と<code>--host</code>を外してstdio（ネットワークを開かない方式）へ切り替えるか削除します。外部から到達できた場合は侵害を前提に、SSH鍵やクラウドの認証情報、トークンを再発行します。</p>
+</section>
+<section class="part part-spec">
+<h3 class="part-title">メモ：確認の手順と範囲</h3>
+<ul class="story-list"><li><strong>Mac・Linuxでの確認</strong>：<code>find ~ -path &#x27;*/node_modules/mcp-http-server/package.json&#x27; 2&gt;/dev/null</code> でnpxキャッシュを含めて探せる。稼働中は <code>ps aux | grep -E &#x27;mcp-server-(commands|filesystem|browser)&#x27;</code> で確認</li><li><strong>版の判別</strong>：<code>mcp-http-server/dist/startServer.js</code> で <code>HOST = host</code> の行を確認し、末尾が <code>&#x27;::&#x27;</code> なら脆弱な版</li><li><strong>影響する版</strong>：npm上の <code>mcp-http-server</code> は1.2.0〜1.2.4、コマンド用とファイル用は1.2.0〜1.2.29</li><li><strong>CISAの悪用一覧</strong>：米政府CISAのKEVの12月23日更新版には未掲載で、同庁の一覧だけの監視では気づきにくい</li></ul>
+</section>
+<footer class="story-source"><span class="label">出典</span><span class="source-item"><a href="https://pluto.security/blog/cvss-10-in-bytedance/" target="_blank" rel="noopener">Pluto Securityの検証報告</a><span class="domain">pluto.security</span></span><span class="source-item"><a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html" target="_blank" rel="noopener">The Hacker Newsの報道</a><span class="domain">thehackernews.com</span></span><span class="source-item"><a href="https://github.com/bytedance/UI-TARS-desktop" target="_blank" rel="noopener"><span class="nobr">UI-TARS-desktop</span>（GitHub）</a><span class="domain">github.com</span></span><span class="source-item"><a href="https://www.npmjs.com/package/mcp-http-server" target="_blank" rel="noopener"><span class="nobr">mcp-http-server</span>（npm）</a><span class="domain">npmjs.com</span></span></footer>
+</article>
+
+<article class="story" id="story-2">
+<p class="story-num">02</p>
+<h2 class="story-title"><span class="title-part">Google<span class="nobr">「Gemini 4」</span>2モデルのコードがテスト環境から流出</span><span class="title-gap"> </span><span class="title-part">顧客データへの不正アクセスの兆候なし</span></h2>
+<section class="part part-summary">
+<h3 class="part-title">3行で言うと</h3>
+<ul class="story-list"><li>12月24〜25日（現地時間）に従業員の認証情報に関わる脆弱性を突かれ、クラウドのテスト環境から<span class="nobr">「Gemini 4 Hydrogen」</span><span class="nobr">「Carbon」の</span>コードの写しが流出した</li><li>Googleはアクセスを遮断済みで、モデルの改ざんや顧客・利用者・学習データへの不正アクセスの兆候はなく、通常どおり稼働中としている。ただし「コー<span class="nobr">ドの写し」の</span>具体範囲は未公表だ</li><li>Geminiを使う会社が今日すぐ利用停止や設定変更をする必要はない。顧客から聞かれたら、公表済みの範囲で説明できるよう社内で共有しておきたい</li></ul>
+</section>
+<p class="story-lead">Googleは12月29日（現地時間）、Geminiを置く独立したテスト環境へ外部から不正アクセスがあり、一般提供済みの<span class="nobr">「Gemini 4 Hydrogen」と</span><span class="nobr">「Gemini 4 Carbon」の</span>コードの写しが持ち出されたと公表しました。親会社のAlphabetも同日署名した報告書を米証券取引委員会（SEC）へ提出しています。Googleは未公開の次世代モデルを含む他モデルへのアクセスの兆候や内部関与はないとし、法執行機関と連携して調査中です。</p>
+<section class="part part-spec">
+<h3 class="part-title">メモ：公表された範囲と専門家の指摘</h3>
+<ul class="story-list"><li><strong>発生と公表</strong>：侵入は2026年12月24日と25日（現地時間）。公表とForm <span class="nobr">8-K</span>（Item 1.05）署名は12月29日</li><li><strong>未公表の範囲</strong>：盗まれた具体範囲や攻撃にAIが使われたかは未公表。英紙The Guardianに対しAI Now InstituteのHeidy Khlaaf氏は、完全な重み（AIの本体にあたる数値データ）か学習・微調整のコードか不明なため危険度の見積もりが難しいと指摘</li><li><strong>背景</strong>：Googleは自社や他社のAIモデルに対するアクセス・蒸留（出力から別モデルへ性能を写す手法）・コード持ち出しの試みが複数あると説明</li><li><strong>第三者の見解</strong>：セキュリティ企業SemgrepのIsaac Evans CEOは同紙に対し、主要AI企業からのコード窃盗として公に知られた初の事例だとしつつ、Googleの検知能力が高いために判明した可能性もあると述べた</li></ul>
+</section>
+<footer class="story-source"><span class="label">出典</span><span class="source-item"><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener">Googleの公式発表</a><span class="domain">blog.google</span></span><span class="source-item"><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm" target="_blank" rel="noopener">AlphabetのSEC提出書類（Form <span class="nobr">8-K</span>）</a><span class="domain">sec.gov</span></span><span class="source-item"><a href="https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas" target="_blank" rel="noopener">The Guardianの報道</a><span class="domain">theguardian.com</span></span></footer>
+</article>
+
+  <p class="issue-scope">この号について：12月30日朝（日本時間）に専用のX収集リスト・ホーム・検索で話題を確認し、セキュリティ企業の報告、公式発表、米SEC提出書類、GitHub・npmの一次情報と報道を照合しました</p>
+
+  <nav class="issue-nav" aria-label="前後の号"><a class="prev" href="2026-12-29.html"><small>前の号</small>← 2026年12月29日（火）</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="policy">編集方針：Xで話題になった動きから、仕事への影響が大きいものを選びます。内容と数値は、発表元の資料、第三者の計測、報道で確かめます。発表元の主張と確かめた事実を書き分け、編集部の見方は「どう見るか」の欄に分けて書きます。誤りは、訂正の注記を付けて直します。</p>
+    <p class="colophon">© 2026 合同会社ToPARZ ・ <a href="../">バックナンバー</a> ・ <a href="../feed.xml">RSS</a></p>
+  </div>
+</footer>
+</body>
+</html>
