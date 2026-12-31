@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026年12月31日（木）のIT・AIニュース｜ToPARZ IT News</title>
+<meta name="description" content="今日の1本：米5機関、AI発見の弱点で暗号4群を名指し　Web通信の主要暗号の一部、NISTが2028年から原則禁止">
+<link rel="canonical" href="https://toparz-dev.github.io/IT-news/articles/2026-12-31.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ToPARZ IT News">
+<meta property="og:title" content="2026年12月31日（木）のIT・AIニュース｜ToPARZ IT News">
+<meta property="og:description" content="今日の1本：米5機関、AI発見の弱点で暗号4群を名指し　Web通信の主要暗号の一部、NISTが2028年から原則禁止">
+<meta property="og:url" content="https://toparz-dev.github.io/IT-news/articles/2026-12-31.html">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-12-31">
+<meta name="build-id" content="6421508bdad32d35">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="ToPARZ IT News" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=3cab6eb8">
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="../">ToPARZ IT News</a>
+    <p class="masthead-tagline">AIを仕事で使う人のための日刊ニュース。話題になった動きを、発表元の資料と報道で確かめて届けます。</p>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <header class="issue-head">
+    <p class="kicker">Daily IT News ・ No.65</p>
+    <h1 class="issue-title">2026年12月31日（木）</h1>
+    <p class="issue-meta"><span>1本</span><span>読了 約4分</span></p>
+    
+  </header>
+
+  
+
+  <article class="story" id="story-1">
+<p class="story-num">01</p>
+<h2 class="story-title"><span class="title-part">米5機関、AI発見の弱点で暗号4群を名指し</span><span class="title-gap"> </span><span class="title-part">Web通信の主要暗号の一部、NISTが2028年から原則禁止</span></h2>
+<section class="part part-summary">
+<h3 class="part-title">3行で言うと</h3>
+<ul class="story-list"><li>最も脆弱な暗号3群は即時対処、Web通信やサーバー接続で広く使われる<span class="nobr">P-256</span>やEd25519など一部の楕円曲線暗号も速やかな移行が求められ、NIST指針では2028年から原則使用禁止となる</li><li>米政府高官は、AI企業による弱点発見を受けた12月2日の初回警告から状況が悪化したわけではないと説明。攻撃者が発見を再現したか、実際に暗号を破ったかは明かしていない</li><li>受託開発の会社は、自社と顧客のシステムに対象3群が残っていないか、<span class="nobr">P-256</span>やEd25519の利用箇所の棚卸しを開発担当者に依頼したい</li></ul>
+</section>
+<p class="story-lead">12月6日号では、OpenAIとAnthropicが未公開AIの試験中に暗号の弱点を見つけたとする共同声明を伝えました。同声明では対象の暗号方式が非公表でした。米5機関は12月30日（米国時間）の続報共同声明で、量子計算機でも破られにくい耐量子暗号へ優先移行すべき4つの暗号方式群を名指ししました。同日にNISTは移行期限も改定しました。</p>
+<section class="part part-plain">
+<h3 class="part-title">3群は即時対処、<span class="nobr">P-256</span>やEd25519も速やかな移行の対象</h3>
+<p>米最先端AI研究所（米政府の表記はfrontier SI labs）の数学的発見による従来の公開鍵暗号の一部へのリスク評価は12月2日から変わらないとし、4群の扱いを示しました。</p>
+<ul class="story-list"><li><strong>即時対処の対象3群</strong>：デジタル署名アルゴリズムのDSA、非推奨の<span class="nobr">Diffie-Hellman</span>群（IKEグループ22、23、24など）、ペアリングベースの楕円曲線暗号。承認済み暗号への更新や補償策で直ちに対処するよう求めました</li><li><strong>速やかな移行の対象1群</strong>：<span class="nobr">P-384</span>と<span class="nobr">P-521</span>以外の素数体上の楕円曲線暗号（ECDH <span class="nobr">P-256</span>、ECDSA <span class="nobr">P-256</span>、Ed25519など）。NSAの勧告やNIST・CISAの指針に沿って移行を求めています</li></ul>
+<p>CyberScoopによると、米政府高官は12月30日、現時点で必ずしも関係しない方式への言及が多かったため防御側が優先順位を付けられるよう対象を明示したと説明しました。The Recordによると、重要分野で残るDSAがAIを使った少ない資源での攻撃（低資源攻撃）に悪用される懸念も挙げ、移行が難しい場合の補償策にインターネットからの切り離しを例示しました。</p>
+</section>
+<section class="part part-plain">
+<h3 class="part-title">NISTが移行日程を改定、384ビット未満の楕円曲線は2028年から原則禁止</h3>
+<p>NISTは12月30日に暗号移行日程を更新し、従来の指針（SP <span class="nobr">800-131A</span>、NIST IR 8547）を置き換えました。</p>
+<div class="table-wrap"><table class="story-table"><thead><tr><th class="left" scope="col">時期</th><th class="left" scope="col">対象の暗号方式</th><th class="left" scope="col">NISTの扱い</th></tr></thead><tbody><tr><td class="left num">現在（12月30日更新）</td><td class="left"><span class="nobr">P-256</span>・Ed25519など384ビット未満の楕円曲線</td><td class="left">非推奨（移行を推奨）</td></tr><tr><td class="left num">2027年12月31日後</td><td class="left">上記384ビット未満の楕円曲線</td><td class="left">使用禁止（保護済みデータの検証等は例外）</td></tr><tr><td class="left num">2028年12月31日後</td><td class="left">RSA、<span class="nobr">P-384</span>以上の楕円曲線など量子脆弱な方式</td><td class="left">非推奨</td></tr><tr><td class="left num">2032年12月31日後</td><td class="left">量子脆弱な公開鍵暗号全般</td><td class="left">原則として使用禁止（予定）</td></tr></tbody></table></div>
+<p class="note">※2026年12月30日更新のNIST「Cryptographic Algorithm Transit<span class="nobr">ions」</span>より。FIPS 186型パラメータの有限体<span class="nobr">Diffie-Hellman</span>とMQVは現在すでに使用禁止。</p>
+<p><span class="nobr">P-256</span>やEd25519は2028年から原則使用禁止となる一方、RSAや<span class="nobr">P-384</span>以上は2028年末まで非推奨の対象外です。NISTは最新研究を評価し耐量子暗号標準（<span class="nobr">ML-KEM</span>、<span class="nobr">ML-DSA</span>、<span class="nobr">SLH-DSA</span>）の安全性への信頼は変わらないとしています。共同声明は、直接移行が難しい民間企業に承認が残る方式への暫定移行を案内しています。</p>
+</section>
+<section class="part part-plain">
+<h3 class="part-title">専門家は256ビット楕円曲線の弱体化を推測、数日以内に追加指針</h3>
+<p>The Recordによると、電話会見でも高官は攻撃者の再現や解読の有無を明かしませんでした。一方で、CISAとNISTが数日以内に追加指針を出す見込みだと述べました。</p>
+<p>暗号技術者のFilippo Valsorda氏は、同じ対象リストを含む12月2日のNSA勧告の解説で、AI企業の開示であるため量子計算機ではなく通常の計算機による攻撃（古典的攻撃）とみています。<span class="nobr">P-256</span>やEd25519が外れRSAや<span class="nobr">P-384</span>が残る点からは、256ビット楕円曲線の弱体化を示唆すると分析しています。</p>
+</section>
+<section class="part part-insight">
+<h3 class="part-title">どう見るか</h3>
+<p><span class="nobr">P-256</span>やEd25519はHTTPS通信やSSH鍵で日常的に使われるため、受託開発の会社も移行を保守計画へ組み込む段階です。CISAとNISTの追加指針で期限が前倒しされたときや、独立した攻撃実証が出たときは対応を急ぎます。</p>
+<p>経営・事務の担当者は「DSAや旧<span class="nobr">Diffie-Hellman</span>の有無と、<span class="nobr">P-256</span>・Ed25519のHTTPS（TLS）・SSH鍵・認証基<span class="nobr">盤の所在」の</span>棚卸しを開発担当者へ依頼します。開発担当者は即時対処の3群を確認して対処し、公開システムから順にValsorda氏が挙げたTLSの<code>X25519MLKEM768</code>有効化、OpenSSH 10.6の<code>ssh-mldsa44-ed25519</code>移行、<span class="nobr">P-384</span>やRSA 3072への暫定移行を計画します。</p>
+</section>
+<section class="part part-spec">
+<h3 class="part-title">メモ：確認と移行の条件</h3>
+<ul class="story-list"><li><strong>発表5機関</strong>：ODNI（米国家情報長官室）、ONCD（米国家サイバー長官室）、NSA（米国家安全保障局）、CISA（米サイバーセキュリティ・インフラセキュリティ庁）、NIST（米国立標準技術研究所）</li><li><strong>移行先のNIST標準</strong>：<span class="nobr">ML-KEM</span>（FIPS 203）、<span class="nobr">ML-DSA</span>（FIPS 204）、<span class="nobr">SLH-DSA</span>（FIPS 205）</li><li><strong>優先順位の基準</strong>：暗号の脆弱さとシステム価値に加え、長期秘匿データの機密性、信頼基盤・認証の鍵、インターネット公開の有無、移行所要時間で判断するよう案内</li><li><strong>社内認証局の暫定策</strong>：Valsorda氏は12月2日の解説で、プライベートPKIは<span class="nobr">ML-DSA</span>移行が困難ならRSA 3072または<span class="nobr">P-384</span>を挙げた</li></ul>
+</section>
+<footer class="story-source"><span class="label">出典</span><span class="source-item"><a href="https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography" target="_blank" rel="noopener">CISAの続報共同声明</a><span class="domain">cisa.gov</span></span><span class="source-item"><a href="https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography" target="_blank" rel="noopener">NISTの続報共同声明</a><span class="domain">nist.gov</span></span><span class="source-item"><a href="https://csrc.nist.gov/projects/crypto-transitions" target="_blank" rel="noopener">NISTの暗号移行日程</a><span class="domain">csrc.nist.gov</span></span><span class="source-item"><a href="https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades" target="_blank" rel="noopener">The Recordの報道</a><span class="domain">therecord.media</span></span><span class="source-item"><a href="https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/" target="_blank" rel="noopener">CyberScoopの報道</a><span class="domain">cyberscoop.com</span></span><span class="source-item"><a href="https://words.filippo.io/nsa-advisory/" target="_blank" rel="noopener">Filippo Valsorda氏の技術解説</a><span class="domain">words.filippo.io</span></span></footer>
+</article>
+
+  <p class="issue-scope">この号について：12月31日朝（日本時間）に専用のX収集リスト・ホーム・検索で話題を確認し、米CISA・NISTの公式発表と暗号移行日程、報道、専門家の解説を照合しました</p>
+
+  <nav class="issue-nav" aria-label="前後の号"><a class="prev" href="2026-12-30.html"><small>前の号</small>← 2026年12月30日（水）</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="policy">編集方針：Xで話題になった動きから、仕事への影響が大きいものを選びます。内容と数値は、発表元の資料、第三者の計測、報道で確かめます。発表元の主張と確かめた事実を書き分け、編集部の見方は「どう見るか」の欄に分けて書きます。誤りは、訂正の注記を付けて直します。</p>
+    <p class="colophon">© 2026 合同会社ToPARZ ・ <a href="../">バックナンバー</a> ・ <a href="../feed.xml">RSS</a></p>
+  </div>
+</footer>
+</body>
+</html>
