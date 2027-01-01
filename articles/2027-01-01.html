@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027年1月1日（金）のIT・AIニュース｜ToPARZ IT News</title>
+<meta name="description" content="今日の2本：Anthropic「Claude Opus 5.6」、不保存契約の企業も既定で30日保持　未承認ならエラー／SpaceXの新AI「Grok 5」、第三者指数が前世代34から60へ上昇　限定ベータで公開">
+<link rel="canonical" href="https://toparz-dev.github.io/IT-news/articles/2027-01-01.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ToPARZ IT News">
+<meta property="og:title" content="2027年1月1日（金）のIT・AIニュース｜ToPARZ IT News">
+<meta property="og:description" content="今日の2本：Anthropic「Claude Opus 5.6」、不保存契約の企業も既定で30日保持　未承認ならエラー／SpaceXの新AI「Grok 5」、第三者指数が前世代34から60へ上昇　限定ベータで公開">
+<meta property="og:url" content="https://toparz-dev.github.io/IT-news/articles/2027-01-01.html">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2027-01-01">
+<meta name="build-id" content="190237e6c2b4142c">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="ToPARZ IT News" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=3cab6eb8">
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="../">ToPARZ IT News</a>
+    <p class="masthead-tagline">AIを仕事で使う人のための日刊ニュース。話題になった動きを、発表元の資料と報道で確かめて届けます。</p>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <header class="issue-head">
+    <p class="kicker">Daily IT News ・ No.66</p>
+    <h1 class="issue-title">2027年1月1日（金）</h1>
+    <p class="issue-meta"><span>2本</span><span>読了 約6分</span></p>
+    
+  </header>
+
+  
+
+  <article class="story" id="story-1">
+<p class="story-num">01</p>
+<h2 class="story-title"><span class="title-part">Anthropic<span class="nobr">「Claude Opus 5.6」</span>、不保存契約の企業も既定で30日保持</span><span class="title-gap"> </span><span class="title-part">未承認ならエラー</span></h2>
+<section class="part part-summary">
+<h3 class="part-title">3行で言うと</h3>
+<ul class="story-list"><li>プロンプトと出力を保存しない契約（ZDR）のまま承認なしでOpus 5.6を呼ぶとエラーになる。これまで同社の別系統（Fable・Mythos）に限っていた30日保持が、Opus系へ初めて広がった</li><li>対象はAPI・Claude Code・主要3社のクラウド経由のすべて。個人向けプランや通常の企業向けチャットはもともと保存されるため変更はない。Opus 5.5以下は不保存契約のまま使える</li><li>顧客に「入力を保<span class="nobr">存しない」と</span>約束している会社は、Opus 5.6へ切り替える前に契約条件と設定を確認し、Opus 5.5に留めるか例外申請・自社クラウド保存を選ぶ必要がある</li></ul>
+</section>
+<p class="story-lead">Anthropicは12月21日（米国時間）、一般提供した<span class="nobr">「Claude Opus 5.6」を</span>追加の安全対策を課す対象モデル<span class="nobr">「Covered Models」に</span>指定しました。入力と出力を最低30日間保持する条件が、APIからクラウド経由まで全経路に適用されます。技術メディアTNWは12月30日（現地時間）、不保存の約束を前提にしてきた企業顧客から反発が出ていると伝えました。</p>
+<section class="part part-plain">
+<h3 class="part-title">未承認で呼ぶとエラー、経路ごとに挙動が異なる</h3>
+<p>Anthropicの公式文書によると、対象モデルのプロンプトと出力は最低30日間保持された後に自動削除されます。ただし安全調査や法的義務がある場合は除かれます。影響を受けるのはZDRを使う組織で、事前の審査・承認（適格確認）がないまま不保存設定で呼ぶと経路ごとに次の挙動になります。</p>
+<ul class="story-list"><li><strong>Claude API（Claude Platform）</strong>：保持を有効にせずOpus 5.6を呼ぶと、400エラーが返ります</li><li><strong>Google Cloud（Google管理版）</strong>：データ共有をオンにするまで403エラーになります</li><li><strong>Amazon Bedrock</strong>：データ保持を有効にするまでエラーになります</li><li><strong>Microsoft Foundry（Azure）</strong>：ZDR設定済みの場合は別のAzureサブスクリプションを作る必要があります</li></ul>
+</section>
+<section class="part part-plain">
+<h3 class="part-title">複数回にまたがる攻撃の検知が理由、顧客から不満の声</h3>
+<p>Anthropicは理由について、1回ずつの検査では見抜けない攻撃への対策だと説明しています。表現を少しずつ変えて大量に試す「<span class="nobr">Best-of-N</span>脱獄」や、複数回のやり取りにまたがる国家支援のスパイ活動、データ恐喝などを自動安全システムで検知するためです。保持データは許可なくモデルの学習には使われず、既定ではAnthropic社員も閲覧できません。自動検知で要注意と判定された場合など限られた経路に限り、承認された少数の担当者が改ざんできない監査ログを残して確認します。</p>
+<p>一方、米メディアThe Information（TNWが引用）によると、数百社に不保存を約束しているAIエージェント開発元のDay.aiは全顧客へOpus 5.6を提供できないと述べました。ソフト開発会社Twin Sunの代表も事前予告がほとんどなかったと批判しました。TNWは両社の証言を独自検証していません。</p>
+</section>
+<section class="part part-plain">
+<h3 class="part-title">ZDR契約の組織がOpus 5.6を使う3つの選択肢</h3>
+<p>Opus 5.5に留まる選択を除くと、Anthropicの公式文書にある対応方法は大きく3つです。</p>
+<div class="table-wrap"><table class="story-table"><thead><tr><th class="left" scope="col">対応方法</th><th class="left" scope="col">対象・使える条件</th><th class="left" scope="col">主な制約</th></tr></thead><tbody><tr><td class="left">30日保持を有効化（経路別の設定）</td><td class="left">すべての商用顧客</td><td class="left">設定対象のOpus 5.6の入出力が最低30日保持される</td></tr><tr><td class="left">従来のZDRの継続（適格確認）</td><td class="left">社内利用、または利用者が直接プロンプトを送れない製品</td><td class="left">審査・承認が必要。顧客が直接入力できる製品には使えない</td></tr><tr><td class="left">自社クラウド保存（EFS・ベータ）</td><td class="left">適格確認を受けた企業（自社ストレージに30日保存）</td><td class="left">Microsoft Foundryは未対応。米医療情報（PHI）と医療向け契約（BAA）は対象外</td></tr></tbody></table></div>
+<p class="note">※Anthropicの公式文書（Covered Models・Enterprise Frontier Safeguards）より。いずれも利用方針とリアルタイムの安全検査は引き続き適用されます。</p>
+<p>EFSではAnthropic側の追加料金は不要ですが、クラウドの保存料や転送費は自社負担です。自社ストレージのデータもAnthropic形式で暗号化されます。自動監視が検知した案件（Safety Cases）は自社担当者が確認します。</p>
+</section>
+<section class="part part-insight">
+<h3 class="part-title">どう見るか</h3>
+<p>Claude CodeやAPIで顧客データを扱う受託開発の会社は、Opus 5.6への切り替えを通常の更新と同じ手順で進めてはいけません。OpenAIが企業向け最上位のAIでZDRの維持（承認制）を打ち出す中、Anthropicは既定の30日保持と監視を優先しました。Opus 5.6を対象モデルから外すか、審査不要のZDRを復活させない限り、この方針は続きます。</p>
+<p>経営・事務の担当者は「顧客と不保存を約束している案件や、社内のZDR契<span class="nobr">約の有無」を</span>開発担当者に確認します。開発担当者はClaude ConsoleのData retention画面やクラウド設定を確かめます。そのうえで不保存が必要な案件は<code>claude-opus-5-5</code>に固定するか、適格確認・EFS・ワークスペース分離のどれを採るか決めます。</p>
+</section>
+<section class="part part-spec">
+<h3 class="part-title">メモ：設定と確認の条件</h3>
+<ul class="story-list"><li><strong>対象モデル</strong>：Opus 5.6のほか、一般提供のClaude Fable 5〜5.2と、承認パートナー限定のClaude Mythos 5〜5.2が対象</li><li><strong>ワークスペース分離</strong>：Claude ConsoleのData retentionページ（<code>platform.claude.com/data-controls/retention</code>）で、Opus 5.6を使う場所だけ保持を有効にでき、他は不保存を維持できる</li><li><strong>EFSの適用範囲</strong>：EFSを有効にしたワークスペースでは、保持不要のAIを含むすべてのMessages API通信がEFSの対象になる。コード実行コンテナやFiles APIのアップロード、Batch APIの結果などは対象外</li><li><strong>クラウド別の違い</strong>：Amazon BedrockとGoogle Cloudで保持を有効にした場合、データは各クラウド事業者の環境内に留まる。EFSも両クラウドでは事業者側が運用し、ベータ中は一部の制御が異なる</li><li><strong>Claude Codeでの扱い</strong>：API経由なら利用するワークスペースの設定に従い、BedrockやGoogle Cloud経由なら各クラウド環境の保持設定に従う</li></ul>
+</section>
+<footer class="story-source"><span class="label">出典</span><span class="source-item"><a href="https://support.claude.com/en/articles/15425695-covered-models" target="_blank" rel="noopener">AnthropicのCovered Models解説</a><span class="domain">support.claude.com</span></span><span class="source-item"><a href="https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models" target="_blank" rel="noopener">対象モデルのデータ保持方針</a><span class="domain">support.claude.com</span></span><span class="source-item"><a href="https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6" target="_blank" rel="noopener">Claude Opus 5.6の変更点</a><span class="domain">platform.claude.com</span></span><span class="source-item"><a href="https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview" target="_blank" rel="noopener">Enterprise Frontier Safeguards文書</a><span class="domain">platform.claude.com</span></span><span class="source-item"><a href="https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers" target="_blank" rel="noopener">TNWの報道</a><span class="domain">thenextweb.com</span></span></footer>
+</article>
+
+<article class="story" id="story-2">
+<p class="story-num">02</p>
+<h2 class="story-title"><span class="title-part">SpaceXの新AI<span class="nobr">「Grok 5」</span>、第三者指数が前世代34から60へ上昇</span><span class="title-gap"> </span><span class="title-part">限定ベータで公開</span></h2>
+<section class="part part-summary">
+<h3 class="part-title">3行で言うと</h3>
+<ul class="story-list"><li>評価機関Artificial Analysisの総合指数はhigh・maxで60となり、前世代Grok 4.7のxhigh設定34から大幅上昇。AnthropicとOpenAIの各AIに次ぐ水準だ</li><li>対象はUltra契約者（Grok.comで月額<span class="nobr">200ドル</span>、約3万<span class="nobr">2,500円</span>）と承認された利用者に限られる。通常API料金は入力<span class="nobr">2ドル</span>・出力<span class="nobr">6ドル</span>（100万トークンあたり）で、ベータ中は半額となる</li><li>一般提供前で申し込み制の限定ベータのため、通常の受託開発案件で今日すぐ移行する必要はない</li></ul>
+</section>
+<p class="story-lead">SpaceX Super Intelligenceは12月31日（米国時間）、コーディングや工学、知識労働向けの新AI<span class="nobr">「Grok 5」を</span>ベータ版として公開しました。同社はSpaceXとTeslaの実務エンジニアリング評価で公開済みの他社AIを上回ったとしていますが、これは自社内の評価です。評価機関Artificial Analysisの12月31日時点の計測では、推論の強さ（考える深さ）がhighでもmaxでも同じ総合指数になりました。評価課題1件あたりの費用はhighが<span class="nobr">2.98ドル</span>（<span class="nobr">約485円</span>）でした。maxの<span class="nobr">6.97ドル</span>（<span class="nobr">約1,130円</span>）より57%安い結果です。</p>
+<section class="part part-spec">
+<h3 class="part-title">メモ：ベータ版の条件と第三者計測</h3>
+<ul class="story-list"><li><strong>利用条件</strong>：Grok.comのUltra契約かベータ申請の承認が必要。9to5Macによると米App StoreのGrok Build経由は月額<span class="nobr">259.99ドル</span>。企業向けは営業担当へ問い合わせる</li><li><strong>第三者の総合指数</strong>：Artificial Analysis Intelligence Index v5.1.1（9評価の統合、同価格帯の中央値48）の比較は、max設定のClaude Opus 5.6が65、<span class="nobr">GPT-6.3</span> Astraが61。xhigh設定のGemini 4 Neonは59</li><li><strong>処理時間（同機関）</strong>：評価課題1件あたりhighが4.6分、maxが10.4分で、maxは同価格帯の中央値8.3分より遅い</li><li><strong>API料金と上限</strong>：標準の256Kトークン以下は100万トークンあたり入力<span class="nobr">2ドル</span>・出力<span class="nobr">6ドル</span>・キャッシュ<span class="nobr">0.20ドル</span>（ベータ中は半額）。コンテキスト上限は50万トークンで、ベータ後は100万トークンを通常料金の3倍で提供予定。円換算は<span class="nobr">1ドル</span><span class="nobr">162.6円</span></li><li><strong>得意分野の計測（同機関・max）</strong>：知識労働の<span class="nobr">AA-Briefcase</span> v1.1は首位の1,822 Elo。端末操作の<span class="nobr">Terminal-Bench</span> 4.1は67.7%（Grok 4.7のxhighは25.3%）。科学分野の<span class="nobr">Terminal-Bench-Science</span>は78.6%（同13.3%）</li></ul>
+</section>
+<footer class="story-source"><span class="label">出典</span><span class="source-item"><a href="https://spacexsi.com/news/grok-5" target="_blank" rel="noopener">SpaceX Super Intelligenceの発表</a><span class="domain">spacexsi.com</span></span><span class="source-item"><a href="https://artificialanalysis.ai/articles/grok-5" target="_blank" rel="noopener">Artificial Analysisの解説</a><span class="domain">artificialanalysis.ai</span></span><span class="source-item"><a href="https://artificialanalysis.ai/models/grok-5" target="_blank" rel="noopener">Artificial Analysisのモデル詳細</a><span class="domain">artificialanalysis.ai</span></span><span class="source-item"><a href="https://9to5mac.com/2026/12/31/grok-5-beta-access/" target="_blank" rel="noopener">9to5Macの報道</a><span class="domain">9to5mac.com</span></span></footer>
+</article>
+
+  <p class="issue-scope">この号について：1月1日朝（日本時間）に専用のX収集リスト・ホーム・検索で話題を確認し、AnthropicとSpaceX Super Intelligenceの公式文書・発表、Artificial Analysisの計測、報道を照合しました</p>
+
+  <nav class="issue-nav" aria-label="前後の号"><a class="prev" href="2026-12-31.html"><small>前の号</small>← 2026年12月31日（木）</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="policy">編集方針：Xで話題になった動きから、仕事への影響が大きいものを選びます。内容と数値は、発表元の資料、第三者の計測、報道で確かめます。発表元の主張と確かめた事実を書き分け、編集部の見方は「どう見るか」の欄に分けて書きます。誤りは、訂正の注記を付けて直します。</p>
+    <p class="colophon">© 2027 合同会社ToPARZ ・ <a href="../">バックナンバー</a> ・ <a href="../feed.xml">RSS</a></p>
+  </div>
+</footer>
+</body>
+</html>
